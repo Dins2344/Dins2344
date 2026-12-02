@@ -1,34 +1,44 @@
-<h1 align="center">Hi 👋, I'm Dinson Davis</h1>
-<h3 align="center">Self-taught MERN stack developer</h3> 
-
-
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dins2344&label=Profile%20views&color=0e75b6&style=flat" alt="dins2344" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dins2344" alt="dins2344" /></a> </p>
-<img align='right' width='400' alt= 'codingimg' src='https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif'/>
-
-- 🔭 I’m currently working on **My portfolio**
-
-- 🌱 I’m currently learning **next.js**
-
-- 💬 Ask me about **react, nodeJs, mongoDB**
-
-- 📫 How to reach me **dinson.cd@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/dinzenn" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dinzenn" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/dinson23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="dinson23" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://pugjs.org" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/pug.svg" alt="pug" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
-
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
----
-[![](https://visitcount.itsvg.in/api?id=Dins2344&icon=2&color=1)](https://visitcount.itsvg.in)
+# Dinson C D
+ 
+Full-stack developer working mostly in Node.js, TypeScript and React. I spent two years at Neutrinos in Bangalore building backend APIs and microservices for Manulife, Sun Life and a UAE bank. Since January 2026 I've been freelancing: GaragePulse, a workshop management platform, runs in production at a garage in Kerala, and I've shipped a few products of my own alongside it.
+ 
+I'm looking for a full-time role, remote or onsite.
+Email: dinson.cd@gmail.com · [LinkedIn](https://www.linkedin.com/in/dinson-davis-61164b165/) · [LeetCode](https://leetcode.com/dinson23)
+ 
+## Projects
+ 
+### GaragePulse: workshop management platform
+[Live](https://dctech.space/home) · [API](https://github.com/Dins2344/garageCrm-be) · [Web](https://github.com/Dins2344/garageCrm-fe) · [Mobile](https://github.com/Dins2344/garageCrm-app)
+ 
+Job cards, estimates, invoicing, inventory, customers, vehicles, staff and service reminders for independent garages. It replaced paper job cards at the workshop it was built for.
+ 
+- Multi-tenant API on Express 5, TypeScript and PostgreSQL (Drizzle). Every record is scoped to a garage, and tenant-isolation tests check that one garage gets a 404 for another garage's data.
+- Layered as route → controller → usecase → model, with Zod validation, OpenAPI docs, and service reminders sent by SMS and email from a cron job.
+- Tested with Vitest and Supertest against an in-process Postgres (PGlite). A push to `main` builds a Docker image and redeploys to EC2 through GitHub Actions.
+- React 19 web app (React Hook Form, Zod, Recharts, Testing Library) and a React Native app for mechanics.
+### ChatFlow AI: RAG chatbot platform
+[Code](https://github.com/Dins2344/chatFlow)
+ 
+Train a chatbot on a web page or uploaded documents, then embed it on any site with one script tag.
+ 
+- RAG pipeline: chunking, OpenAI embeddings, pgvector similarity search, and answers from Claude, OpenAI or Gemini, chosen per bot.
+- Stripe billing with monthly quotas, per-IP rate limiting, per-bot domain allowlists and SSRF-guarded URL fetching.
+- MongoDB for application data, PostgreSQL with pgvector for embeddings, Redis for caching and counters. Deployed with Docker behind nginx on a single EC2 t2.micro.
+### Trove: offline semantic file search for Windows
+[Download](https://github.com/Dins2344/trove/releases) · [Code](https://github.com/Dins2344/trove)
+ 
+- Finds passages in your own files by meaning, using a transformer model that runs on the device. No account, API key or server.
+- Hybrid SQLite FTS5 and vector search: 4 ms median and 6 ms p95 across 2,200 passages, with 106 unit and integration tests running in CI.
+### MyGarage: car and bike records for Android
+[Google Play](https://play.google.com/store/apps/details?id=com.dctechs.mygarage)
+ 
+- Offline-first Expo / React Native app. Vehicle papers live in encrypted SQLite, on-device OCR reads expiry dates from scans, and reminders go out before insurance, PUC or service fall due.
+- Optional cloud sync and family sharing. Files are encrypted on the phone (AES-256-GCM) before upload to a Node.js and PostgreSQL API.
+## Tech I work with
+ 
+- Languages: TypeScript, JavaScript
+- Frontend: React, React Native (Expo), Electron, Tailwind CSS, React Hook Form, Recharts
+- Backend: Node.js, Express, REST, Zod, JWT, OpenAPI
+- Data: PostgreSQL (Drizzle), MongoDB (Mongoose), Redis, SQLite, pgvector
+- Testing and delivery: Vitest, Supertest, Testing Library, Docker, GitHub Actions, AWS EC2, nginx
+ 
